@@ -14,6 +14,17 @@ export function LandingPage() {
       <p className="font-satoshi text-s absolute top-4 left-4 font-black text-white drop-shadow-lg md:top-6 md:left-6">
         Christopher Mong
       </p>
+      <nav className="font-satoshi absolute top-4 right-4 flex gap-6 text-sm font-black text-white drop-shadow-lg md:top-6 md:right-6">
+        <button className="cursor-pointer transition-opacity hover:opacity-70">
+          About
+        </button>
+        <button className="cursor-pointer transition-opacity hover:opacity-70">
+          Contact
+        </button>
+        <button className="cursor-pointer transition-opacity hover:opacity-70">
+          FAQ
+        </button>
+      </nav>
       <motion.p
         className="font-amanojaku absolute right-4 bottom-4 text-sm font-black text-white drop-shadow-lg md:right-6 md:bottom-6"
         animate={{ y: [0, 6, 0] }}
