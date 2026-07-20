@@ -8,7 +8,7 @@ export function LandingPage() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 1, delay: 0.4 }}
     >
-      <h2 className="font-amanojaku text-3xl font-black text-white drop-shadow-lg">
+      <h2 className="font-amanojaku mb-50 text-3xl font-black text-white drop-shadow-lg">
         This is a pretty cool background huh?
       </h2>
       <p className="font-satoshi text-s absolute top-4 left-4 font-black text-white drop-shadow-lg md:top-6 md:left-6">
